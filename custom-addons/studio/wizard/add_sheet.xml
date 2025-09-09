@@ -11,7 +11,7 @@
                 </group>
 
                 <footer>
-                    <button string="add_sheet" type="object" name="add_sheet" class="btn-primary"/>
+                    <button string="Submit" type="object" name="add_sheet" class="btn-primary"/>
                     <button string="Cancel" class="btn-secondary" special="cancel"/>
                 </footer>
             </form>

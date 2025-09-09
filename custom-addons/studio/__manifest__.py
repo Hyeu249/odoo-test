@@ -10,6 +10,7 @@
         "security/ir.model.access.csv",
         "data/sequence.xml",
         "wizard/add_sheet.xml",
+        "wizard/create_menu.xml",
         "views/menu.xml",
         "views/sheet.xml",
     ],

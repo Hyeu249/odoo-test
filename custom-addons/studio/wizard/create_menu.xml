@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="view_studio_create_menu_wiz_form" model="ir.ui.view">
+        <field name="name">studio.create.menu.wiz.form</field>
+        <field name="model">studio.create.menu.wiz</field>
+        <field name="arch" type="xml">
+            <form string="Create Menu">
+                <group>
+                    <field name="name"/>
+                    <field name="description"/>
+                </group>
+
+                <footer>
+                    <button string="Submit" type="object" name="create_menu" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_studio_create_menu_wiz" model="ir.actions.act_window">
+        <field name="name">Create Menu</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">studio.create.menu.wiz</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_studio_create_menu_wiz_form"/>
+        <field name="target">new</field>
+    </record>
+    
+    <menuitem id="menu_studio_create_menu" name="New" action="action_studio_create_menu_wiz" sequence="1"/>
+
+</odoo>
+ 
