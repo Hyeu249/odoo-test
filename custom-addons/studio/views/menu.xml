@@ -2,12 +2,7 @@
 <odoo>
 
     <menuitem id="menu_studio_root" name="Studio" sequence="1">
-        <!-- <menuitem id="menu_studio_settings" name="Settings" sequence="5" groups="studio.group_studio_admin"/> -->
-        <menuitem id="menu_studio_settings"
-          name="Settings"
-          sequence="5"
-          groups="studio.group_studio_admin"
-          />
+        <menuitem id="menu_studio_settings" name="Settings" sequence="5" groups="studio.group_studio_admin"/>
     </menuitem>
 
     <menuitem id="base.menu_apps" name="Apps" parent="base.menu_management" sequence="5" groups="base.group_system"/>
